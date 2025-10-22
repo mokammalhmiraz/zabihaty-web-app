@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+@import url('slick-carousel/slick/slick.css');
+@import url('slick-carousel/slick/slick-theme.css');
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+.banner-slider .slick-center{
+  transform: scale(1.1);
+  transition:0.4s;
+   /* padding:  15px 0;  */
+}
+
+.forgotpassdiv{
+  background-image: url(../assets/Auth/forgotpassposter.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+.userprofile-bg{
+  background-image: url(../assets/userprofile/profile-bg.png);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+/*
+.slick-prev,
+        .slick-next {
+          color: #800000; 
+          z-index: 10; 
+          font-size: 24px; 
+        }
+
+        .slick-prev:hover,
+        .slick-next:hover {
+          color: #ff4500; 
+        }
+
+        .slick-prev {
+          left: -40px; 
+        }
+
+        .slick-next {
+          right: -40px; 
+        } */
